@@ -1,0 +1,31 @@
+name: testbin
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # KERAKLI KUTUBXONA: Fayl yo'llarini aniqlash uchun
+  path_provider: ^2.1.2
+  flutter_libserialport: ^0.6.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ASSETS BO'LIMI: esptool.exe ni shu yerda tanitamiz
+  assets:
+    - assets/esptool.exe
